@@ -1,0 +1,126 @@
+@BASE_URL=http://localhost:5000
+@AUTH_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdXRob3JpemVkIjp0cnVlLCJleHAiOjE3NzUzMzM1NDAsInVzZXJfaWQiOjF9._IXiw3ndm_A1678c2ErPbKedkv_oGxcOXKt0y5e2nns
+
+POST {{BASE_URL}}/users
+
+{
+    "name": "João 2",
+    "nick": "jojo2",
+    "email": "joao2@gmail.com",
+    "password": "12345678"
+}
+
+###
+
+GET {{BASE_URL}}/users
+Authorization: Bearer {{AUTH_TOKEN}}
+
+###
+
+GET {{BASE_URL}}/users/3
+Authorization: Bearer {{AUTH_TOKEN}}
+
+###
+
+PUT {{BASE_URL}}/users/3
+Authorization: Bearer {{AUTH_TOKEN}}
+
+{
+    "name": "João Update 2",
+    "nick": "jaozinupdate2",
+    "email": "joaozin2@gmail.com"
+}
+
+###
+
+DELETE {{BASE_URL}}/users/3
+Authorization: Bearer {{AUTH_TOKEN}}
+
+###
+
+POST {{BASE_URL}}/users/1/follow
+Authorization: Bearer {{AUTH_TOKEN}}
+
+###
+
+POST {{BASE_URL}}/users/3/unfollow
+Authorization: Bearer {{AUTH_TOKEN}}
+
+###
+
+GET {{BASE_URL}}/users/3/followers
+Authorization: Bearer {{AUTH_TOKEN}}
+
+###
+
+GET {{BASE_URL}}/users/2/following
+Authorization: Bearer {{AUTH_TOKEN}}
+
+###
+
+POST {{BASE_URL}}/users/1/update-password
+Authorization: Bearer {{AUTH_TOKEN}}
+
+{
+    "new_password": "1234",
+    "current_password": "12345678"
+}
+
+###
+
+POST {{BASE_URL}}/login
+
+{
+    "email": "user1@email.com",
+    "password": "1234"
+}
+
+###
+
+POST {{BASE_URL}}/posts
+Authorization: Bearer {{AUTH_TOKEN}}
+
+{
+    "title": "Test title 3       ",
+    "content": "Test content 3     "
+}
+
+###
+
+GET {{BASE_URL}}/posts/1
+Authorization: Bearer {{AUTH_TOKEN}}
+
+###
+
+GET {{BASE_URL}}/posts
+Authorization: Bearer {{AUTH_TOKEN}}
+
+###
+
+PUT {{BASE_URL}}/posts/2
+Authorization: Bearer {{AUTH_TOKEN}}
+
+{
+    "title": "Test title update       ",
+    "content": "Test content update     "
+}
+
+###
+
+DELETE {{BASE_URL}}/posts/4
+Authorization: Bearer {{AUTH_TOKEN}}
+
+###
+
+GET {{BASE_URL}}/posts/user/1
+Authorization: Bearer {{AUTH_TOKEN}}
+
+###
+
+POST {{BASE_URL}}/posts/7/like
+Authorization: Bearer {{AUTH_TOKEN}}
+
+###
+
+POST {{BASE_URL}}/posts/7/dislike
+Authorization: Bearer {{AUTH_TOKEN}}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevBook - Cadastro de Usuários</title>
+
+    <link rel="stylesheet" href="/assets/css/login.css" />
+  </head>
+  <body>
+    <div class="container-login">
+      <div>
+        <form class="devbook-form" id="register-form">
+          <span>Crie sua conta agora mesmo!</span>
+          <div>
+            <input
+              type="text"
+              name="name"
+              id="name"
+              placeholder="Nome completo"
+              required
+            />
+          </div>
+          <div>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="E-mail"
+              required
+            />
+          </div>
+          <div>
+            <input
+              type="text"
+              name="nick"
+              id="nick"
+              placeholder="Nick"
+              required
+            />
+          </div>
+          <div>
+            <input
+              type="password"
+              name="password"
+              id="password"
+              placeholder="Senha"
+              required
+            />
+          </div>
+          <div>
+            <input
+              type="password"
+              name="confirm-password"
+              id="confirm-password"
+              placeholder="Confirmar senha"
+              required
+            />
+          </div>
+          <a href="/login">Já possui uma conta?</a>
+          <button type="submit" class="btn-devbook">Cadastrar</button>
+        </form>
+      </div>
+    </div>
+
+    {{ template "scripts" }}
+    <script src="/assets/js/register.js"></script>
+  </body>
+</html>

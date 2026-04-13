@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Em Go</title>
+
+    <style>
+      body {
+        font-family:
+          "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+          "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+        background-color: darkslategray;
+      }
+
+      h2 {
+        color: bisque;
+        font-size: 32px;
+      }
+
+      marquee {
+        background: #2a7b9b;
+        background: linear-gradient(
+          90deg,
+          rgba(42, 123, 155, 1) 0%,
+          rgba(87, 199, 133, 1) 50%,
+          rgba(237, 221, 83, 1) 100%
+        );
+      }
+
+      h4 {
+        color: indigo;
+        font-weight: bold;
+      }
+
+      button {
+        font-size: 16px;
+        color: aliceblue;
+        border: none;
+        border-radius: 10px;
+        background-color: darkblue;
+        font-family:
+          "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+          "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+        cursor: pointer;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Página principal</h2>
+
+    <marquee behavior="" direction="">
+      <h4>Seja bem vindo, {{ .Name }}!</h4>
+    </marquee>
+
+    <button id="btn">Clique em mim!</button>
+
+    <script>
+      const btn = document.getElementById("btn");
+      btn.onclick = function () {
+        alert("Botão clicado com sucesso!");
+      };
+    </script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+POST http://localhost:5001/users
+
+{
+    "nome": "Pedro",
+    "email": "pedro.joao@gmail.com"
+}
+
+###
+
+GET http://localhost:5001/users
+
+###
+
+GET http://localhost:5001/users/1
+
+###
+
+PUT http://localhost:5001/users/3
+
+{
+    "nome": "Pedro Atualizado",
+    "email": "pedro.atualizado.joao@gmail.com"
+}
+
+###
+
+DELETE http://localhost:5001/users/3
